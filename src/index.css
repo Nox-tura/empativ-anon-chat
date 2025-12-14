@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F4F6EF; /* sage-50 */
+  color: #10120B; /* sage-900 */
+}
